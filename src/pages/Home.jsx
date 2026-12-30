@@ -251,7 +251,7 @@ export default function Home() {
             </a>
           </div>
 
-          <p className="text-sm text-gray-500">Vadodara · Internship · Aug 2024 – Sept 2024</p>
+          <p className="text-sm text-gray-500">Vadodara · Internship · Aug 2024 – Oct 2024</p>
 
           <ul className="list-disc pl-5 mt-2 space-y-1">
             <li>Worked on the TrustoPay landing page web application given Figma and outsource. used React, and Tailwind CSS.</li>
